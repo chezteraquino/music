@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" sizes="32x32" href="images/ab67616d0000b273394048503e3be0e65e962638.jpg">
+<title>Cup of Joe</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    background: #333;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: orange;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url("images/Cup+of+Joe_FI.webp") no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+.hero p {
+    opacity: 0.8;
+}
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn:hover {
+    background: darkorange;
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* MUSIC */
+.music iframe {
+    margin: 10px;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TOUR */
+.tour-list {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+.tour-item {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="music.html">Music</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Cup of Joe</h1>
+    <p>Latest Album/Single Title</p>
+</div>
+
+<!-- MUSIC -->
+<section id="music">
+    <h2>Music</h2>
+    <p>Listen to our latest tracks</p>
+
+    <!-- Spotify Embed Example -->
+    <iframe style="border-radius:12px" 
+        src="https://open.spotify.com/embed/track/11dFghVXANMlKmJXsNCbNl" 
+        width="300" height="80" frameborder="0" allowfullscreen>
+    </iframe>
+
+    <!-- YouTube Embed -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Rht8rS4cR1s?si=trjvRtaqsz39p2GB&amp;start=7" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+        <img src="images/channels4_profile.jpg" alt="">
+        <img src="images/444304746ffcf3cc5b34483ce112096f.1000x1000x1.png" alt="">
+        <img src="images/ab6761610000e5eb79c590d13042cecbac1705f3.jpg" alt="">
+        <img src="images/cup-of-joe.jpg" alt="">
+    </div>
+</section>
+
+<!-- TOUR -->
+<section id="tour">
+    <h2>Tour Dates</h2>
+
+    <div class="tour-list">
+        <div class="tour-item">
+            <strong>June 10, 2026</strong> - New York, NY
+        </div>
+        <div class="tour-item">
+            <strong>June 15, 2026</strong> - Los Angeles, CA
+        </div>
+        <div class="tour-item">
+            <strong>June 20, 2026</strong> - Chicago, IL
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: musicpublishing@viva.com.ph</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Cup of Joe. All rights reserved.</p>
+    <a href="https://www.facebook.com/CupOfJoeRecords/">Facebook</a>
+    <a href="https://x.com/cupofjoemusic">Twitter</a>
+    <a href="https://www.instagram.com/cupofjoemusic_/">Instagram</a>
+</footer>
+
+</body>
+</html>
